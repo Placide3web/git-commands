@@ -6,7 +6,5 @@ liste des commandes git
 - permet d'initialiser un repertoire
 ## git log 
 - permet de lister les modifications
-## git log 
-- permet de lister les modifications
 ## git add
 - permet d'ajouter un fichier
