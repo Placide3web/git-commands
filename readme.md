@@ -7,4 +7,6 @@ liste des commandes git
 ## git log 
 - permet de lister les modifications
 ## git log 
-- permet de lister les modification
+- permet de lister les modifications
+## git add
+- permet d'ajouter un fichier
