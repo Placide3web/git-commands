@@ -13,4 +13,5 @@ liste des commandes git
 ## git checkout
 - Permet de passer d'une branche à une autre 
 - Permet aussi de se deplacer d'une branche à une autre, avec l'option -b checkout crée la branche si elle n'existe pas
-
+## git pull
+- Permet recuperer les modifications distantes
