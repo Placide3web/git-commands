@@ -1,13 +1,13 @@
 # Commandes git
 ## git push
-permet de pousser les fichiers ou modifications en ligne
+- Permet de pousser les fichiers ou modifications en ligne
 liste des commandes git
 ## git init
-- permet d'initialiser un repertoire
+- Permet d'initialiser un repertoire
 ## git log 
-- permet de lister les modifications
+- Permet de lister les modifications
 ## git add
-- permet d'ajouter un fichier
+- Permet d'ajouter un fichier
 ## git branch
 - Permet de créer une branch
 ## git checkout
