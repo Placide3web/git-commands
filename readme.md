@@ -15,3 +15,7 @@ liste des commandes git
 - Permet aussi de se deplacer d'une branche à une autre, avec l'option -b checkout crée la branche si elle n'existe pas
 ## git pull
 - Permet recuperer les modifications distantes.
+## git rebase
+- Permet de récuperer les modifications de la branche mère.
+- Les modifications de la branche mère sont placées en dessous des modifications de la branche courante.
+- Les modifications de la branche courante sont placées au dessus des modifications de la branche mère.
