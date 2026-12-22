@@ -19,3 +19,8 @@ liste des commandes git
 - Permet de récuperer les modifications de la branche mère.
 - Les modifications de la branche mère sont placées en dessous des modifications de la branche courante.
 - Les modifications de la branche courante sont placées au dessus des modifications de la branche mère.
+## git reset
+- Permet de supprimer un commit 
+- Permet de revenir à un commit precis defini par son identifiant.
+- Attention à utiliser avec précaution.
+3970e03 582334f
